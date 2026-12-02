@@ -1,0 +1,24 @@
+# .aiexclude — @lalsilva/designacoes-vida-e-ministerio-core
+
+# Segredos, credenciais e tokens locais
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.crt
+
+# Artefatos de build, dependências e cobertura (reduz ruído no contexto do agente)
+node_modules/
+dist/
+coverage/
+.vitest/
+*.tsbuildinfo
+*.tgz
+
+# Logs e arquivos de sistema
+*.log
+npm-debug.log*
+package-lock.json
+.DS_Store
